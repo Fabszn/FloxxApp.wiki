@@ -1,4 +1,4 @@
-# Floxx app documentation
+# Floxx App documentation
 
 Access to app : [Floxx App](https://floxx-app.cleverapps.io/)
 
