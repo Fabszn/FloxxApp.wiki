@@ -5,7 +5,7 @@ Access to app : [Floxx App](https://floxx-app.cleverapps.io/)
 
 ## Menu
 
-1. [Login](./login.md)
+1. [Login](./login)
 2. Main menu
 
 	2.1. MySlots
