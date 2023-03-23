@@ -57,7 +57,7 @@ This is from here that all will happen :)
 
 ### MySlots
 
-<img src="images/myslots.png" width="500px" />
+<img src="images/myslots.png" width="500px" height="50%" />
 
 //to be complete
 
