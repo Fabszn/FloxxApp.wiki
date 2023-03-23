@@ -9,9 +9,9 @@ Technically, this is a web app based on the following stack :
 
 Access to app : [Floxx App](https://floxx-app.cleverapps.io/)
 
-## Navigation into app
+# Navigation into app
 
-### Login page
+## Login page
 
 This is the entry point of Floxx App.
 
