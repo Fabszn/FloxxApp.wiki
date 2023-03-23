@@ -16,6 +16,8 @@ Technically, this is a web app based on the following stack :
 
 Access to app : [Floxx App](https://floxx-app.cleverapps.io/)
 
+***
+
 # Navigation into app
 
 ## Login page
@@ -32,6 +34,11 @@ Before the beginning of the Devoxx conference, you should receive your informati
 This is from here that all will happen.. :)
 
 ![Main menu page](./images/mainMenu.png "Main menu page")
+
+*Short description*
+
+* MySlots : Here you will find your planning on whole conference days. 
+*
 	 
 3. Lexique
 
