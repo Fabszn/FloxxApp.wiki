@@ -9,4 +9,4 @@ Technically, this is a web app based on the following stack :
  - PostgresSQL
 
 
-[Documentation of Floxx App](documentation)
+[Floxx App documentation](documentation)
