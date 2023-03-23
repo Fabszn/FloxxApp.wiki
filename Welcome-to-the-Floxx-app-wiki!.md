@@ -14,7 +14,7 @@ Technically, this is a web app based on the following stack :
  - PostgresSQL
 
 
-Access to app : [Floxx App](https://floxx-app.cleverapps.io/){width=100px height=auto
+Access to app : [Floxx App](https://floxx-app.cleverapps.io/)
 
 ***
 
@@ -38,7 +38,7 @@ This is the entry point of Floxx App.
 
 Before the beginning of the Devoxx conference, you should receive your information (login / password)
 
-![Login page](./images/loginPage.png "Login page")
+![Login page](./images/loginPage.png "Login page"){width=100px height=auto}
 
 
 ## Main menu
