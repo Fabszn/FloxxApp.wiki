@@ -9,10 +9,6 @@ Technically, this is a web app based on the following stack :
  - PostgresSQL
 
 
-# Documentation
-
-# Floxx app documentation
-
 Access to app : [Floxx App](https://floxx-app.cleverapps.io/)
 
 ## Navigation into app
