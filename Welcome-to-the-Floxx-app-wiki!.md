@@ -1,5 +1,12 @@
 Floxx is a project that aims to manage attendees flux during conference (mainly for Devoxx France currently).
 
+Main purpose of this app is to ease RedCoat's life while they managing a room at Devoxx FR. 
+
+You will find below a full description of app's screens to ease your diving into it.
+
+
+# Technicals' stuff
+
 Technically, this is a web app based on the following stack : 
 
  - Scala / ZIO
