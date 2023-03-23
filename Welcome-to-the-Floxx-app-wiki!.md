@@ -38,7 +38,8 @@ This is the entry point of Floxx App.
 
 Before the beginning of the Devoxx conference, you should receive your information (login / password)
 
-![Login page](./images/loginPage.png = 100x)
+
+<img src="/images/loginPage.png" width="200px" />
 
 
 ## Main menu
