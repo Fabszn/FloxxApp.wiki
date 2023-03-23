@@ -24,8 +24,7 @@ Zone on top of the screen, below Floxx title, is dedicated to navigation. This i
 
 Navigation zone : 
 
-![Navigation Zone](./images/navigationZone.png "Navigation zone")
-
+<img src="images/navigationZone.png" width="500px" />
 
 *Prefer using app's buttons rather than browser ones*
 
@@ -39,7 +38,7 @@ This is the entry point of Floxx App.
 Before the beginning of the Devoxx conference, you should receive your information (login / password)
 
 
-<img src="images/loginPage.png" width="200px" />
+<img src="images/loginPage.png" width="500px" />
 
 
 ## Main menu
@@ -57,7 +56,7 @@ This is from here that all will happen :)
 
 ### MySlots
 
-![Myslots page](./images/myslots.png "MySlots page")
+<img src="images/myslots.png" width="500px" />
 
 //to be complete
 
