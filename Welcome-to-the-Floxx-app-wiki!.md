@@ -20,15 +20,12 @@ Before the beginning of the Devoxx conference, you should receive your informati
 ![Login page](./images/loginPage.png "Login page")
 
 
-2. Main menu
+## Main menu
 
-	2.1. MySlots
-	
-	2.2. All actives slots
-	
-	2.3. Overflow
-	
-	2.4. Admin. 	 
+This is from here that all will happen.. :)
+
+![Main menu page](./images/mainMenu.png "Main menu page")
+	 
 3. Lexique
 
 
