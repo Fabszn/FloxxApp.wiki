@@ -45,7 +45,8 @@ Before the beginning of the Devoxx conference, you should receive your informati
 
 This is from here that all will happen :)
 
-![Main menu page](./images/mainMenu.png "Main menu page")
+
+<img src="images/mainMenu.png" width="500px" />
 
 *Short description*
 
