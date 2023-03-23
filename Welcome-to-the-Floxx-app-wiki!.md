@@ -55,6 +55,9 @@ This is from here that all will happen :)
 	 
 
 ### MySlots
+
+![Myslots page](./images/myslots.png "MySlots page")
+
 //to be complete
 
 ### All actives' Slots
