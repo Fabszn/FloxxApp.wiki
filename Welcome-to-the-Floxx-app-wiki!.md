@@ -27,7 +27,9 @@ Navigation zone :
 ![Navigation Zone](./images/navigationZone.png "Navigation zone")
 
 
-*prefer using app's buttons either browser ones*
+*Prefer using app's buttons rather than browser ones*
+
+***
 
 # Screens
 ## Login page
