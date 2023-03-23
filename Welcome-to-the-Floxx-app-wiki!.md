@@ -18,7 +18,7 @@ Access to app : [Floxx App](https://floxx-app.cleverapps.io/)
 
 ***
 
-# Navigation into app
+# Navigation
 
 Zone on top of the screen, below Floxx title, is dedicated to navigation. This is here that you will find the buttons that you are able to used to navigate throughout app's screens.
 
@@ -26,6 +26,8 @@ Navigation zone :
 
 ![Navigation Zone](./images/navigationZone.png "Navigation zone")
 
+
+*prefer using app's buttons either browser ones*
 
 # Screens
 ## Login page
