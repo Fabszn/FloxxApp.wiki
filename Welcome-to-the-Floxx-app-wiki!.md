@@ -37,8 +37,10 @@ This is from here that all will happen.. :)
 
 *Short description*
 
-* MySlots : Here you will find your planning on whole conference days. 
-*
+* **MySlots** : Here, you will find your planning on whole conference. 
+* **All actives' Slots** : Here you will find all talks that currently run (information depend on current time and day)
+* **Overflow** : Here, you will find filling state of all currents talks (information depend on current time and day)
+* **Admin.** : this part is dedicated to admin usage
 	 
 3. Lexique
 
