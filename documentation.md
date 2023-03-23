@@ -3,9 +3,17 @@
 Access to app : [Floxx App](https://floxx-app.cleverapps.io/)
 
 
-## Menu
+## Navigation into App
 
-1. [Login](./login)
+### Login page
+
+This is the entry point of Floxx App.
+
+Before the beginning of the Devoxx conference, you should receive your information (login / password)
+
+![Login page](images/loginPage "Login page")
+
+
 2. Main menu
 
 	2.1. MySlots
