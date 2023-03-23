@@ -14,7 +14,7 @@ Technically, this is a web app based on the following stack :
  - PostgresSQL
 
 
-Access to app : [Floxx App](https://floxx-app.cleverapps.io/)
+Access to app : [Floxx App](https://floxx-app.cleverapps.io/){width=100px height=auto
 
 ***
 
