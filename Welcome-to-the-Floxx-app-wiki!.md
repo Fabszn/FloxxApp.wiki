@@ -43,7 +43,7 @@ Before the beginning of the Devoxx conference, you should receive your informati
 
 ## Main menu
 
-This is from here that all will happen.. :)
+This is from here that all will happen :)
 
 ![Main menu page](./images/mainMenu.png "Main menu page")
 
@@ -52,8 +52,17 @@ This is from here that all will happen.. :)
 * **MySlots** : Here, you will find your planning on whole conference. 
 * **All actives' Slots** : Here you will find all talks that currently run (information depend on current time and day)
 * **Overflow** : Here, you will find filling state of all currents talks (information depend on current time and day)
-* **Admin.** : this part is dedicated to admin usage
 	 
+
+### MySlots
+//to be complete
+
+### All actives' Slots
+//to be complete
+
+### Overflow
+//to be complete
+
 3. Lexique
 
 
