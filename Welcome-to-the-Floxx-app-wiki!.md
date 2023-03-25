@@ -79,7 +79,13 @@ This screen could be helpful in case of two redcoats exchange their places or fo
 ### Overflow
 
 
-<img src="images/overflow.png" width="250px" height="450px"/>
+<img src="images/overflow.png" width="250px" height="500px"/>
+
+On this screen, you will find, for current slot time, filling per room. By using following button : 
+
+<img src="images/refresh.png" width="100px" height="100px"/>
+
+you can refresh screen without reload page. 
 
 
 
