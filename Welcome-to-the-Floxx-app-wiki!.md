@@ -59,10 +59,12 @@ This is from here that all will happen :)
 
 <img src="images/myslots.png" width="500px" height="900px" />
 
-//to be complete
+Here, you will you find your agenda for whole conference. 
+When a slot appears in orange color, this is indicated that the talk is currently run. Notice, that button become orange 5mn before the start time of the talk.
 
 ### All actives' Slots
-//to be complete
+
+<img src="images/allactivesSlots.png" width="500px" height="900px" />
 
 ### Overflow
 //to be complete
