@@ -1,11 +1,11 @@
 Floxx is a project that aims to manage attendees flux during conference (mainly for Devoxx France currently).
 
-Main purpose of this app is to ease RedCoat's life while they managing a room at Devoxx FR. 
+The main purpose of this app is to ease RedCoat's life while they manage a room for a talk at Devoxx FR. 
 
-You will find below a full description of app's screens to ease your diving into it.
+You will find below a full description of app's screens to ease your journey into it.
 
 
-# Technicals' stuff
+# Technical stuffs
 
 Technically, this is a web app based on the following stack : 
 
@@ -20,7 +20,7 @@ Access to app : [Floxx App](https://floxx-app.cleverapps.io/)
 
 # Navigation
 
-Zone on top of the screen, below Floxx title, is dedicated to navigation. This is here that you will find the buttons that you are able to used to navigate throughout app's screens.
+The zone on top of the screen, below Floxx title, is dedicated to navigation. This is here that you will find the buttons that you are able to used to navigate throughout app's screens.
 
 Navigation zone : 
 
@@ -66,9 +66,11 @@ When a slot appears in orange color, this is indicated that the talk is currentl
 
 <img src="images/allactivesSlots.png" width="500px" height="900px" />
 
-Here, you will find all slots that currently run for all RedCoats (contrary to of MySlots where slots displayed concern only  current the redcoat connected to Floxx)
+Here, you will find all slots that currently run for all RedCoats (contrary to of MySlots where slots displayed concern only current the redcoat connected to Floxx)
 
-The screen could be helpful in case of two redcoats exchange their places or for other situation for a redcoat that not affected on specific talk. 
+This screen could be helpful in case of two redcoats exchange their places or for other situation for a redcoat that not affected on specific talk. 
+
+**Notice that there is no real importance about who filled information into Floxx about talks. The most important at the end is that information about filling is input in app.**
 
 ### Overflow
 //to be complete
