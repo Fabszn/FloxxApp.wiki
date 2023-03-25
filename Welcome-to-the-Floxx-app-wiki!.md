@@ -79,7 +79,7 @@ This screen could be helpful in case of two redcoats exchange their places or fo
 ### Overflow
 
 
-<img src="images/overflow.png" width="250px" height="450px" style="align:center;"/>
+<img src="images/overflow.png" width="250px" height="450px"/>
 
 
 
