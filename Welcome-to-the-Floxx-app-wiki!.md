@@ -59,12 +59,16 @@ This is from here that all will happen :)
 
 <img src="images/myslots.png" width="500px" height="900px" />
 
-Here, you will you find your agenda for whole conference. 
+Here, you will find your agenda for the whole conference. 
 When a slot appears in orange color, this is indicated that the talk is currently run. Notice, that button become orange 5mn before the start time of the talk.
 
 ### All actives' Slots
 
 <img src="images/allactivesSlots.png" width="500px" height="900px" />
+
+Here, you will find all slots that currently run for all RedCoats (contrary to of MySlots where slots displayed concern only  current the redcoat connected to Floxx)
+
+The screen could be helpful in case of two redcoats exchange their places or for other situation for a redcoat that not affected on specific talk. 
 
 ### Overflow
 //to be complete
