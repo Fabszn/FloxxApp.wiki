@@ -62,6 +62,8 @@ This is from here that all will happen :)
 Here, you will find your agenda for the whole conference. 
 When a slot appears in orange color, this is indicated that the talk is currently run. Notice, that button become orange 5mn before the start time of the talk.
 
+*When you will click on one button, you will access to the screen that enable you to input the filling state of the room.*
+
 ### All actives' Slots
 
 <img src="images/allactivesSlots.png" width="250px" height="450px" />
@@ -70,12 +72,14 @@ Here, you will find all slots that currently run for all RedCoats (contrary to o
 
 This screen could be helpful in case of two redcoats exchange their places or for other situation for a redcoat that not affected on specific talk. 
 
+*When you will click on one button, you will access to the screen that enable you to input the filling state of the room.*
+
 **Notice that there is no real importance about who filled information into Floxx about talks. The most important at the end is that information about filling is input in app.**
 
 ### Overflow
 //to be complete
 
-3. Lexique
+
 
 
 
