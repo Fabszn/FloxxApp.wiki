@@ -78,7 +78,7 @@ This screen could be helpful in case of two redcoats exchange their places or fo
 
 ### Filling percentage
 
-This screen can be accessed from both [Myslot](myslot) and [All actives slots](/Fabszn/FloxxApp/wiki/Welcome-to-the-Floxx-app-wiki!#all-actives-slots)
+This screen can be accessed from both [Myslot](/Fabszn/FloxxApp/wiki/Welcome-to-the-Floxx-app-wiki!#mySlots) and [All actives slots](/Fabszn/FloxxApp/wiki/Welcome-to-the-Floxx-app-wiki!#all-actives-slots)
 
 ### Overflow
 
