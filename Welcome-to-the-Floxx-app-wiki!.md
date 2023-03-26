@@ -76,6 +76,10 @@ This screen could be helpful in case of two redcoats exchange their places or fo
 
 **Notice that there is no real importance about who filled information into Floxx about talks. The most important at the end is that information about filling is input in app.**
 
+### Filling percentage
+
+This screen can be accessed from both [Myslot](myslot) and [All actives slots](allActivesSlots)
+
 ### Overflow
 
 
