@@ -78,7 +78,7 @@ This screen could be helpful in case of two redcoats exchange their places or fo
 
 ### Filling percentage
 
-<img src="images/filling.png" width="250px" height="500px"/>
+<img src="images/filling.png" width="270px" height="500px"/>
 
 This screen can be accessed from both [Myslot](/Fabszn/FloxxApp/wiki/Welcome-to-the-Floxx-app-wiki!#mySlots) and [All actives slots](/Fabszn/FloxxApp/wiki/Welcome-to-the-Floxx-app-wiki!#all-actives-slots)
 
