@@ -110,11 +110,13 @@ You can refresh screen without reload page.
 
 **Now let me answer to the following questions  : **
 
-### How gives more details when room is FULL
+### How gives more details when room is FULL ?
 
-When your room is full just click on 100% button, that's all (notice, by clicking on button 100%, it switch to **Over**, keep it in mind for later) 
+When your room is full just click on 100% button, that's all.
 
-<div><img src="images/100per.png" width="100px" height="100px"/> then <img src="images/over.png" width="100px" height="100px"/><div/>
+Notice, by clicking on button 100%, it switched to **Over**, keep it in mind for later...
+
+<div><img src="images/100per.png" width="100px" height="100px"/> then <img src="images/overButton.png" width="100px" height="100px"/><div/>
 
 But even if your room is full, flow of attendees is continuing to access to your room. That's mean your room could be candidate to overflow election.
 
