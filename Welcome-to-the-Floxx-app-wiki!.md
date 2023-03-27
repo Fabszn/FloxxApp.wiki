@@ -102,7 +102,7 @@ By using following button :
 
 You can refresh screen without reload page. 
 
-**In the following section [++++++], you can see the workflow that able to a RedCoat propose its room to the overflow retransmission room.**
+**In the following section [How gives more details when room is FULL ?](Fabszn/FloxxApp/wiki/Welcome-to-the-Floxx-app-wiki!#how-gives-more-details-when-room-is-full-), you can see the workflow that able to a RedCoat propose its room to the overflow retransmission room.**
 
 ## Worfkow during conference
 
