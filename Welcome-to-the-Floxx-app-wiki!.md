@@ -108,7 +108,7 @@ You can refresh screen without reload page.
 
 *Reminder* : Purpose of Floxx is to provide quickly as possible the filling rate of each room for a specific slot time. With information, the overfow manager will choose which rooms will be showed in overflow rooms
 
-**Now let me answer to the following questions  : **
+**Now let me answer to the following questions  :**
 
 ### How gives more details when room is FULL ?
 
