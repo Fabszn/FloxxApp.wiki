@@ -110,7 +110,7 @@ You can refresh screen without reload page.
 
 **Now let me answer to the following questions  : **
 
-### How I can give more details when my room is full (100%)
+### How gives more details when room is FULL
 
 When your room is full just click on 100% button, that's all (notice, by clicking on button 100%, it switch to **Over**, keep it in mind for later) 
 
