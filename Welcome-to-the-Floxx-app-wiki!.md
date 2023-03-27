@@ -102,7 +102,7 @@ By using following button :
 
 You can refresh screen without reload page. 
 
-**In the following section [How gives more details when room is FULL ?](Fabszn/FloxxApp/wiki/Welcome-to-the-Floxx-app-wiki!#how-gives-more-details-when-room-is-full-), you can see the workflow that able to a RedCoat propose its room to the overflow retransmission room.**
+**In the following section, [How gives more details when room is FULL ?](Welcome-to-the-Floxx-app-wiki!#how-gives-more-details-when-room-is-full-), you can see the workflow that able to a RedCoat propose its room to the overflow retransmission room.**
 
 ## Worfkow during conference
 
@@ -112,13 +112,13 @@ You can refresh screen without reload page.
 
 ### How gives more details when room is FULL ?
 
-When your room is full just click on 100% button, that's all.
+When your room is full, just click on 100% button, that's all.
 
 Notice, by clicking on button 100%, it switched to **Over**, keep it in mind for later...
 
 <div><img src="images/100per.png" width="100px" height="100px"/> then <img src="images/overButton.png" width="100px" height="100px"/><div/>
 
-But even if your room is full, flow of attendees is continuing to access to your room. That's mean your room could be candidate to overflow election.
+But even if your room is full, the flow of attendees is continuing to access to your room. That's mean your room could be candidate to overflow election.
 
 In this case, you have to notice it to the person who is in charge of managing overflow rooms. To achieve this, you have to click on button **Over** 
 
