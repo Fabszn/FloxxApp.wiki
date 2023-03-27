@@ -106,14 +106,19 @@ You can refresh screen without reload page.
 
 ## Worfkow during conference
 
-*Reminder* : Purpose of Floxx is to provide quickly as possible the filling rate of each room for a specific slot time. With those information, the overfow manager will choose which rooms will be showed in overflow rooms
+*Reminder* : Purpose of Floxx is to provide quickly as possible the filling rate of each room for a specific slot time. With information, the overfow manager will choose which rooms will be showed in overflow rooms
 
-Now let me answer to the following questions  : 
+**Now let me answer to the following questions  : **
 
 ### How I can give more details when my room is full (100%)
 
-When your room is full just click on 100% button, that's all. 
+When your room is full just click on 100% button, that's all (notice, by clicking on button 100%, it switch to **Over**, keep it in mind for later) 
+
+<div><img src="images/100per.png" width="100px" height="100px"/> then <img src="images/over.png" width="100px" height="100px"/><div/>
+
 But even if your room is full, flow of attendees is continuing to access to your room. That's mean your room could be candidate to overflow election.
+
+In this case, you have to notice it to the person who is in charge of managing overflow rooms. To achieve this, you have to click on button **Over** 
 
 
 
