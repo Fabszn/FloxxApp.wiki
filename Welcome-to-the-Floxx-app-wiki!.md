@@ -128,15 +128,15 @@ On this popin, you can choose between 3 positions :
 
  - **Full** : Room is just full, no more person wants to access to your room. Nothing will happen. Situation remain as room filled at 100%
 
-How **Full** will appear on overflow screen : <img src="images/full.png" width="100px" height="150px"/>
+How **Full** will appear on overflow screen : <img src="images/full.png" width="150px" height="200px"/>
 
  - **Moderate** : Some few persons want to access to the room when this one is already full. By selected 'Moderate', room will appear on overflow screen as potentially candidate to go in overflow with low requirement. 
 
-How **Moderate** will appear on overflow screen : <img src="images/moderate.png" width="100px" height="150px"/>
+How **Moderate** will appear on overflow screen : <img src="images/moderate.png" width="150px" height="200px"/>
 
  - **Required** : A Lot of people want to access to the room when this one is already full. By selected 'Required', room will appear on overflow screen as required candidate to go in overflow with high requirement
 
-How **Required** will appear on overflow screen : <img src="images/required.png" width="100px" height="150px"/>
+How **Required** will appear on overflow screen : <img src="images/required.png" width="150px" height="200px"/>
 
 
 
