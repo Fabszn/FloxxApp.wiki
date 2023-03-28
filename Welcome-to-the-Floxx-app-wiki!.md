@@ -150,6 +150,7 @@ This information will appear on Overflow screen, below room **Amphi B.**
 <img src="images/selectedRoomOverflow.png" width="300px" height="350px"/>
 <p/>
 
+This information is very useful to be communicated to attendees :)
 
 ### How I can modify a mistake clic in Floxx ?
 
