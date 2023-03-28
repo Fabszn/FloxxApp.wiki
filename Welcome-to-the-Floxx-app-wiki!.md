@@ -124,7 +124,7 @@ But even if your room is full, the flow of attendees is continuing to access to 
 In this case, you have to notice it to the person who is in charge of managing overflow rooms. To achieve this, you have to click on button **Over** then a popin appear. 
 
 <p align="center">
-<img src="images/popin.png" width="100px" height="150px"/>
+<img src="images/popin.png" width="300px" height="350px"/>
 <p/>
 On this popin, you can choose between 3 positions : 
 
@@ -141,6 +141,17 @@ How **Moderate** will appear on overflow screen : <img src="images/moderate.png"
 How **Required** will appear on overflow screen : <img src="images/required.png" width="150px" height="200px"/>
 
 
+### How I can see which rooms are in overflow ?
+
+Quickly after beginning of slot time, two rooms should be selected to be put in overflow rooms. 
+This information will appear on Overflow screen, below room **Amphi B.** 
+
+<p align="center">
+<img src="images/selectedRoomOverflow.png" width="300px" height="350px"/>
+<p/>
 
 
+### How I can modify a mistake clic in Floxx ?
+
+	Whether on filling percentage screen or on overflow details popin, if you make a mistake by clicking on wrong button, no worries !! Floxx works in the manner that the last clic is the truth. So to fix the error, just clic again but on the right button :)
 
