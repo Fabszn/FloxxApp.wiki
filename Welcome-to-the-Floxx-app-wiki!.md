@@ -116,12 +116,27 @@ When your room is full, just click on 100% button, that's all.
 
 Notice, by clicking on button 100%, it switched to **Over**, keep it in mind for later...
 
-<div><img src="images/100per.png" width="100px" height="100px"/> then <img src="images/overButton.png" width="200px" height="100px"/><div/>
+<div><img src="images/100per.png" width="100px" height="150px"/> then <img src="images/overButton.png" width="150px" height="100px"/><div/>
 
 But even if your room is full, the flow of attendees is continuing to access to your room. That's mean your room could be candidate to overflow election.
 
-In this case, you have to notice it to the person who is in charge of managing overflow rooms. To achieve this, you have to click on button **Over** 
+In this case, you have to notice it to the person who is in charge of managing overflow rooms. To achieve this, you have to click on button **Over** then a popin appear. 
 
+<img src="images/popin.png" width="100px" height="150px"/>
+
+On this popin, you can choose between 3 positions : 
+
+ - **Full** : Room is just full, no more person wants to access to your room. Nothing will happen. Situation remain as room filled at 100%
+
+How **Full** will appear on overflow screen : <img src="images/full.png" width="100px" height="150px"/>
+
+ - **Moderate** : Some few persons want to access to the room when this one is already full. By selected 'Moderate', room will appear on overflow screen as potentially candidate to go in overflow with low requirement. 
+
+How **Moderate** will appear on overflow screen : <img src="images/moderate.png" width="100px" height="150px"/>
+
+ - **Required** : A Lot of people want to access to the room when this one is already full. By selected 'Required', room will appear on overflow screen as required candidate to go in overflow with high requirement
+
+How **Required** will appear on overflow screen : <img src="images/required.png" width="100px" height="150px"/>
 
 
 
