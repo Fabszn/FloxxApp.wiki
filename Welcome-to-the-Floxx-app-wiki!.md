@@ -154,5 +154,8 @@ This information is very useful to be communicated to attendees :)
 
 ### How I can modify a mistake clic in Floxx ?
 
-	Whether on filling percentage screen or on overflow details popin, if you make a mistake by clicking on wrong button, no worries !! Floxx works in the manner that the last clic is the truth. So to fix the error, just clic again but on the right button :)
+	Whether on filling percentage screen or on overflow details popin, 
+	if you make a mistake by clicking on wrong button, no worries !! 
+	Floxx works in the manner that the last clic is the truth. 
+	So to fix the error, just clic again but on the right button :)
 
