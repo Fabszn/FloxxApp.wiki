@@ -84,7 +84,8 @@ This screen could be helpful in case of two redcoats exchange their places or fo
 This screen can be accessed from both [Myslot](/Fabszn/FloxxApp/wiki/Welcome-to-the-Floxx-app-wiki!#mySlots) and [All actives slots](/Fabszn/FloxxApp/wiki/Welcome-to-the-Floxx-app-wiki!#all-actives-slots)
 
 When you are accessed to this screen is meaning that you are in context of specific talk (you can see details on top of the screen).
-Each Button correspond to a filling rate. By clicking on one of those, you automatically save the value indicated on it. Then the value will be displayed on [Overflow](/Fabszn/FloxxApp/wiki/Welcome-to-the-Floxx-app-wiki!overflow) screen.
+Each Button correspond to a filling rate. By clicking on one of those, you automatically save the value indicated on it. Then the value will be displayed on 
+[Overflow](/Fabszn/FloxxApp/wiki/Welcome-to-the-Floxx-app-wiki!overflow) screen.
 
 
 `In case of wrong selecting value, no worries, just click again on  button with the right value. **Last clicked button will be the last keept value, so feel free to click on button as necessary**`
@@ -93,9 +94,11 @@ Each Button correspond to a filling rate. By clicking on one of those, you autom
 ### Overflow
 
 <p align="center">
-<img src="images/overflow.png" width="250px" height="500px"/>
+<img src="images/firstFloor.png" width="250px" height="500px"/>
+<img src="images/secondFloor.png" width="250px" height="500px"/>
 <p/>
 On this screen, you will find, for current slot time, filling per room. 
+Take look on top of circles, 2 tabs to access to the first floor or second floor.
 
 By using following button : 
 <p align="center">
@@ -154,8 +157,5 @@ This information is very useful to be communicated to attendees :)
 
 ### How I can modify a mistake clic in Floxx ?
 
-	Whether on filling percentage screen or on overflow details popin, 
-	if you make a mistake by clicking on wrong button, no worries !! 
-	Floxx works in the manner that the last clic is the truth. 
-	So to fix the error, just clic again but on the right button :)
+	Whether on filling percentage screen or on overflow details popin, if you make a mistake by clicking on wrong button, no worries !! Floxx works in the manner that the last clic is the truth. So to fix the error, just clic again but on the right button :)
 
