@@ -106,56 +106,25 @@ By using following button :
 <p/>
 You can refresh screen without reload page. 
 
-**In the following section, [How gives more details when room is FULL ?](Welcome-to-the-Floxx-app-wiki!#how-gives-more-details-when-room-is-full-), you can see the workflow that able to a RedCoat propose its room to the overflow retransmission room.**
 
 ## Worfkow during conference
 
-*Reminder* : Purpose of Floxx is to provide quickly as possible the filling rate of each room for a specific slot time. With information, the overfow manager will choose which rooms will be showed in overflow rooms
+*Reminder* : Purpose of Floxx is to provide quickly as possible the filling rate of each room for a specific slot time. This information will be shared in live with **Voxxrin** app. This application is used by attendees. So, attendees can see in live which rooms remain accessible and which ones are full. 
 
-**Now let me answer to the following questions  :**
+ - From the **My slots** screen, I select, by clicking, the next room that I will supervise.
+ 
+ - The filling screen appears.
+ 
+ - From now, you will click on the percentage button gradually on depending on number of attending in the room. 
+ 
+*Ideally, you should update the filling rate as quickly as possible ; Purpose is to keep information freshly as possible to keep attendees up to date if current room is full or not.*
 
-### How gives more details when room is FULL ?
+** that's all! In this way, attendees can avoid frustrated feeling of the fulled room.**
 
-When your room is full, just click on 100% button, that's all.
-
-Notice, by clicking on button 100%, it switched to **Over**, keep it in mind for later...
-
-<p align="center"><img src="images/100per.png" width="150px" height="100px"/> then <img src="images/overButton.png" width="150px" height="100px"/><p/>
-
-But even if your room is full, the flow of attendees is continuing to access to your room. That's mean your room could be candidate to overflow election.
-
-In this case, you have to notice it to the person who is in charge of managing overflow rooms. To achieve this, you have to click on button **Over** then a popin appear. 
-
-<p align="center">
-<img src="images/popin.png" width="300px" height="350px"/>
-<p/>
-On this popin, you can choose between 3 positions : 
-
- - **Full** : Room is just full, no more person wants to access to your room. Nothing will happen. Situation remain as room filled at 100%
-
-How **Full** will appear on overflow screen : <img src="images/full.png" width="150px" height="200px"/>
-
- - **Moderate** : Some few persons want to access to the room when this one is already full. By selected 'Moderate', room will appear on overflow screen as potentially candidate to go in overflow with low requirement. 
-
-How **Moderate** will appear on overflow screen : <img src="images/moderate.png" width="150px" height="200px"/>
-
- - **Required** : A Lot of people want to access to the room when this one is already full. By selected 'Required', room will appear on overflow screen as required candidate to go in overflow with high requirement
-
-How **Required** will appear on overflow screen : <img src="images/required.png" width="150px" height="200px"/>
-
-
-### How I can see which rooms are in overflow ?
-
-Quickly after beginning of slot time, two rooms should be selected to be put in overflow rooms. 
-This information will appear on Overflow screen, below room **Amphi B.** 
-
-<p align="center">
-<img src="images/selectedRoomOverflow.png" width="300px" height="350px"/>
-<p/>
-
-This information is very useful to be communicated to attendees :)
 
 ### How I can modify a mistake clic in Floxx ?
 
-	Whether on filling percentage screen or on overflow details popin, if you make a mistake by clicking on wrong button, no worries !! Floxx works in the manner that the last clic is the truth. So to fix the error, just clic again but on the right button :)
+	Whether on filling percentage screen, if you make a mistake by clicking on wrong button, no worries !! 
+
+Floxx works in the manner that the last clic is the truth. So to fix the error, just clic again but on the right button :)
 
