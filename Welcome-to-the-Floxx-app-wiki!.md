@@ -84,6 +84,7 @@ This screen could be helpful in case of two redcoats exchange their places or fo
 This screen can be accessed from both [Myslot](/Fabszn/FloxxApp/wiki/Welcome-to-the-Floxx-app-wiki!#mySlots) and [All actives slots](/Fabszn/FloxxApp/wiki/Welcome-to-the-Floxx-app-wiki!#all-actives-slots)
 
 When you are accessed to this screen is meaning that you are in context of specific talk (you can see details on top of the screen).
+
 Each Button correspond to a filling rate. By clicking on one of those, you automatically save the value indicated on it. Then the value will be displayed on 
 [Overflow](/Fabszn/FloxxApp/wiki/Welcome-to-the-Floxx-app-wiki!overflow) screen.
 
@@ -105,6 +106,20 @@ By using following button :
 <img src="images/refresh.png" width="100px" height="100px"/>
 <p/>
 You can refresh screen without reload page. 
+
+### Planning
+
+This screen show the planning on of whole conference  (3 days).
+
+By clicking on block, you can access to the slot details as, room, kind of talk, speaker(s), and which red coat is affected on the room. 
+
+Important : If you want exchange your room with another redcoat, you should ask (by whatsapp, or directly) the admin user to operate the change in Floxx.
+  
+Floxx must be always up-to-date to be able to the redcoat's manager to know who is where. 
+
+### Informations
+
+This space provide some usefull for redcoat or attendees information. Feel free to ask to add any information if you think there is missing one.
 
 
 ## Worfkow during conference
